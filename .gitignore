@@ -1,0 +1,20 @@
+# Dependências e builds
+node_modules/
+backend/dist/
+web/dist/
+android/.gradle/
+android/build/
+android/app/build/
+
+# Segredos e variáveis locais (NUNCA subir para GitHub público)
+.env
+backend/.env
+web/.env
+*.local
+
+# Logs e arquivos temporários
+*.log
+fidesp.log
+uploads/
+qrcode-fidesp.png
+.DS_Store
